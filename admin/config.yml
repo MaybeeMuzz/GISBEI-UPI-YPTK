@@ -1,6 +1,5 @@
 backend:
-  name: github
-  repo: MaybeeMuzz/GISBEI-UPI-YPTK
+  name: git-gateway
   branch: main
 
 # For local development, change to:
