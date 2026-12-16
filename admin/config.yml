@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: USERNAME/gisbei-upi-padang
+  repo: MaybeeMuzz/GISBEI-UPI-YPTK
   branch: main
 
 # For local development, change to:
