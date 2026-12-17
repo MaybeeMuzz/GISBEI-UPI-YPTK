@@ -1,2 +1,7 @@
 .freebuff/
+.cloud-attachments/
 screenshots/
+_logo_tmp/
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
